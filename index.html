@@ -238,21 +238,22 @@
     </div>
   </footer>
 
-  <script>
+   <script>
     const phone = "2349066886724";
-    const msg = encodeURIComponent("Hello Chibueze, I'd like to inquire about your team's services.");
-    const waUrl = "https://wa.me/" + phone + "?text=" + msg;
+    const text = encodeURIComponent("Hello Chibueze, I'd like to inquire about your team's services.");
+    const waAppLink = "whatsapp://send?phone=" + phone + "&text=" + text;
 
     document.querySelectorAll(".wa-link").forEach(btn => {
-      btn.href = waUrl;
+      btn.href = waAppLink;
     });
 
-    const emailUser = "njokuchibueze2";
-    const emailDomain = "gmail.com";
+    const user = "njokuchibueze2";
+    const host = "gmail.com";
     document.querySelectorAll(".email-link").forEach(btn => {
-      btn.href = "mailto:" + emailUser + "@" + emailDomain + "?subject=" + encodeURIComponent("Service Inquiry");
+      btn.href = "mailto:" + user + "@" + host + "?subject=" + encodeURIComponent("Service Inquiry");
     });
   </script>
+
 
 </body>
 </html>
