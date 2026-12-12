@@ -241,7 +241,7 @@
   <script>
     const phone = "2349066886724";
     const msg = encodeURIComponent("Hello Chibueze, I'd like to inquire about your team's services.");
-    const waUrl = "https://wa.me" + phone + "?text=" + msg;
+    const waUrl = "https://wa.me/" + phone + "?text=" + msg;
 
     document.querySelectorAll(".wa-link").forEach(btn => {
       btn.href = waUrl;
